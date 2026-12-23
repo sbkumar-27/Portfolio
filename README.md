@@ -3,7 +3,7 @@
 A personal portfolio website to showcase my skills, projects and contact details.
 
 ## 🔗 Live Demo
-[View Portfolio](your-live-link-here)
+[View Portfolio](https://sbkumar-27.github.io/Portfolio/)
 
 ## 📄 Sections
 - About Me
